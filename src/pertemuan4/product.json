@@ -1,0 +1,317 @@
+[
+    {
+      "id": 1,
+      "name": "Stroller Bayi Elegant",
+      "description": "Stroller multifungsi yang nyaman dan aman untuk si kecil.",
+      "price": 1250000,
+      "image": "./public/img/stroller.jpg",
+      "details": {
+        "brand": "BabyElle",
+        "releaseYear": 2023,
+        "officialWebsite": "https://babyelleofficial.com"
+      },
+      "tags": ["Stroller", "Outdoor", "Multifungsi", "Nyaman"]
+    },
+    {
+      "id": 2,
+      "name": "Box Tidur Bayi Kayu",
+      "description": "Tempat tidur bayi dari kayu jati, desain klasik dan kokoh.",
+      "price": 1750000,
+      "image": "./public/img/boxbayi.jpg",
+      "details": {
+        "brand": "BabyWood",
+        "releaseYear": 2022,
+        "officialWebsite": "https://babywood.id"
+      },
+      "tags": ["Tempat Tidur", "Kayu", "Aman", "Desain Klasik"]
+    },
+    {
+      "id": 3,
+      "name": "Paket Perawatan Bayi Lengkap",
+      "description": "Isi 10 item perlengkapan mandi dan perawatan kulit bayi.",
+      "price": 320000,
+      "image": "./public/img/perawatanbayi.jpeg",
+      "details": {
+        "brand": "PureBaby",
+        "releaseYear": 2024,
+        "officialWebsite": "https://purebaby.co.id"
+      },
+      "tags": ["Perawatan", "Kulit Bayi", "Lengkap", "Aman"]
+    },
+    {
+      "id": 4,
+      "name": "Gendongan Bayi Ergonomis",
+      "description": "Nyaman dipakai dan mendukung pertumbuhan tulang bayi.",
+      "price": 450000,
+      "image": "./public/img/gendongan.jpg",
+      "details": {
+        "brand": "ErgoBaby",
+        "releaseYear": 2021,
+        "officialWebsite": "https://ergobaby.com"
+      },
+      "tags": ["Gendongan", "Ergonomis", "Support Tulang", "Outdoor"]
+    },
+    {
+      "id": 5,
+      "name": "Mainan Edukasi Musik",
+      "description": "Mainan musik interaktif untuk stimulasi sensorik bayi.",
+      "price": 215000,
+      "image": "./public/img/mainanmusik.webp",
+      "details": {
+        "brand": "Fisher Price",
+        "releaseYear": 2023,
+        "officialWebsite": "https://fisher-price.mattel.com"
+      },
+      "tags": ["Mainan", "Edukasi", "Musik", "Sensorik"]
+    },
+    {
+      "id": 6,
+      "name": "Paket Popok Bayi Hemat",
+      "description": "Popok sekali pakai dengan teknologi anti bocor.",
+      "price": 180000,
+      "image": "./public/img/popok.jpeg",
+      "details": {
+        "brand": "MamyPoko",
+        "releaseYear": 2023,
+        "officialWebsite": "https://mamypoko.co.id"
+      },
+      "tags": ["Popok", "Sekali Pakai", "Anti Bocor", "Hemat"]
+    },
+    {
+      "id": 7,
+      "name": "Botol Susu Anti Kolik",
+      "description": "Botol susu dengan katup anti kolik untuk kenyamanan bayi.",
+      "price": 99000,
+      "image": "./public/img/botolsusu.jpeg",
+      "details": {
+        "brand": "Philips Avent",
+        "releaseYear": 2022,
+        "officialWebsite": "https://www.philips.co.id"
+      },
+      "tags": ["Botol Susu", "Anti Kolik", "Nyaman", "Feeding"]
+    },
+    {
+      "id": 8,
+      "name": "Sterilizer Botol Bayi",
+      "description": "Alat untuk mensterilkan botol susu dan dot bayi.",
+      "price": 490000,
+      "image": "./public/img/sterilizerbotol.jpeg",
+      "details": {
+        "brand": "Tommee Tippee",
+        "releaseYear": 2021,
+        "officialWebsite": "https://www.tommeetippee.com"
+      },
+      "tags": ["Sterilizer", "Botol", "Kebersihan", "Elektronik"]
+    },
+    {
+      "id": 9,
+      "name": "Thermometer Digital Bayi",
+      "description": "Pengukur suhu tubuh bayi yang akurat dan cepat.",
+      "price": 135000,
+      "image": "./public/img/termometer.jpeg",
+      "details": {
+        "brand": "Omron",
+        "releaseYear": 2023,
+        "officialWebsite": "https://www.omronhealthcare.com"
+      },
+      "tags": ["Kesehatan", "Thermometer", "Digital", "Cepat"]
+    },
+    {
+      "id": 10,
+      "name": "Krim Ruam Popok",
+      "description": "Krim pelindung kulit bayi dari ruam dan iritasi.",
+      "price": 57000,
+      "image": "./public/img/krimruam.jpeg",
+      "details": {
+        "brand": "Bepanthen",
+        "releaseYear": 2022,
+        "officialWebsite": "https://www.bepanthen.co.id"
+      },
+      "tags": ["Perawatan", "Kulit", "Anti Ruam", "Krim"]
+    },
+    {
+      "id": 11,
+      "name": "Baby Monitor Kamera",
+      "description": "Pantau bayi melalui kamera dan audio dari jarak jauh.",
+      "price": 1200000,
+      "image": "./public/img/monitor.png",
+      "details": {
+        "brand": "iBaby",
+        "releaseYear": 2023,
+        "officialWebsite": "https://www.ibabylabs.com"
+      },
+      "tags": ["Monitor", "Kamera", "Smart", "Parenting"]
+    },
+    {
+      "id": 12,
+      "name": "Kursi Makan Bayi Lipat",
+      "description": "Kursi makan portable untuk bayi usia 6 bulan ke atas.",
+      "price": 650000,
+      "image": "./public/img/kursimakan.jpeg",
+      "details": {
+        "brand": "Chicco",
+        "releaseYear": 2021,
+        "officialWebsite": "https://www.chicco.co.id"
+      },
+      "tags": ["Kursi Makan", "Portable", "Multifungsi", "Makan"]
+    },
+    {
+      "id": 13,
+      "name": "Playmat Edukasi",
+      "description": "Alas bermain bayi dengan warna dan bentuk menarik.",
+      "price": 300000,
+      "image": "./public/img/playmat.jpg",
+      "details": {
+        "brand": "Skip Hop",
+        "releaseYear": 2023,
+        "officialWebsite": "https://www.skiphop.com"
+      },
+      "tags": ["Playmat", "Bermain", "Edukasi", "Aman"]
+    },
+    {
+      "id": 14,
+      "name": "Baju Bayi Katun Premium",
+      "description": "Baju bayi lembut, adem, dan ramah kulit sensitif.",
+      "price": 95000,
+      "image": "./public/img/baju.jpg",
+      "details": {
+        "brand": "Mothercare",
+        "releaseYear": 2022,
+        "officialWebsite": "https://www.mothercare.co.id"
+      },
+      "tags": ["Pakaian", "Katun", "Lembut", "Fashion"]
+    },
+    {
+      "id": 15,
+      "name": "Paket Makanan Bayi Organik",
+      "description": "Makanan bayi sehat tanpa pengawet dan gula tambahan.",
+      "price": 200000,
+      "image": "./public/img/makanan.jpeg",
+      "details": {
+        "brand": "Little Spoon",
+        "releaseYear": 2023,
+        "officialWebsite": "https://www.littlespoon.com"
+      },
+      "tags": ["Makanan", "Organik", "Sehat", "Nutrisi"]
+    },
+    {
+      "id": 16,
+      "name": "Bak Mandi Bayi Lipat",
+      "description": "Bak mandi bayi praktis, bisa dilipat dan mudah disimpan.",
+      "price": 450000,
+      "image": "./public/img/bakmandi.jpeg",
+      "details": {
+        "brand": "BabySafe",
+        "releaseYear": 2021,
+        "officialWebsite": "https://www.babysafe.co.id"
+      },
+      "tags": ["Mandi", "Bak", "Lipat", "Portable"]
+    },
+    {
+      "id": 17,
+      "name": "Sepatu Bayi Anti Slip",
+      "description": "Sepatu lucu untuk bayi dengan sol anti selip.",
+      "price": 120000,
+      "image": "./public/img/sepatu.jpeg",
+      "details": {
+        "brand": "Carters",
+        "releaseYear": 2022,
+        "officialWebsite": "https://www.carters.com"
+      },
+      "tags": ["Sepatu", "Anti Slip", "Lucu", "Fashion"]
+    },
+    {
+      "id": 18,
+      "name": "Bedong Instan Motif Lucu",
+      "description": "Bedong bayi praktis dan elastis dengan desain menarik.",
+      "price": 95000,
+      "image": "./public/img/bedong.png",
+      "details": {
+        "brand": "Velvet Junior",
+        "releaseYear": 2023,
+        "officialWebsite": "https://www.velvetjunior.com"
+      },
+      "tags": ["Bedong", "Instan", "Motif", "Lembut"]
+    },
+    {
+      "id": 19,
+      "name": "Tisu Basah Bayi Organik",
+      "description": "Tisu basah tanpa alkohol, aman untuk kulit sensitif.",
+      "price": 35000,
+      "image": "./public/img/tisubasah.jpeg",
+      "details": {
+        "brand": "Pigeon",
+        "releaseYear": 2022,
+        "officialWebsite": "https://www.pigeon.co.id"
+      },
+      "tags": ["Tisu Basah", "Organik", "Tanpa Alkohol", "Higienis"]
+    },
+    {
+      "id": 20,
+      "name": "Alat Pembersih Hidung Bayi",
+      "description": "Penghisap lendir hidung bayi yang lembut dan aman.",
+      "price": 150000,
+      "image": "./public/img/pembersihhidung.jpeg",
+      "details": {
+        "brand": "NasalCare",
+        "releaseYear": 2024,
+        "officialWebsite": "https://nasalcarebaby.com"
+      },
+      "tags": ["Kesehatan", "Hidung", "Pembersih", "Aman"]
+    },
+    
+    {
+        "id": 21,
+        "name": "Bantal Menyusui Multifungsi",
+        "description": "Bantal empuk untuk menyusui dan menopang bayi saat tidur.",
+        "price": 165000,
+        "image": "./public/img/bantalmenyusui.jpg",
+        "details": {
+          "brand": "My Brest Friend",
+          "releaseYear": 2024,
+          "officialWebsite": "https://www.mybrestfriend.com"
+        },
+        "tags": ["Bantal", "Menyusui", "Nyaman", "Multifungsi"]
+      },
+      {
+        "id": 22,
+        "name": "Timbangan Bayi Digital",
+        "description": "Timbangan digital presisi tinggi untuk memantau berat bayi.",
+        "price": 480000,
+        "image": "./public/img/timbanganbayi.jpg",
+        "details": {
+          "brand": "Beurer",
+          "releaseYear": 2023,
+          "officialWebsite": "https://www.beurer.com"
+        },
+        "tags": ["Timbangan", "Digital", "Kesehatan", "Presisi"]
+      },
+      {
+        "id": 23,
+        "name": "Sarung Tangan dan Kaus Kaki Bayi",
+        "description": "Set sarung tangan & kaus kaki lembut untuk melindungi kulit bayi.",
+        "price": 55000,
+        "image": "./public/img/sarungtangan.jpeg",
+        "details": {
+          "brand": "Mothercare",
+          "releaseYear": 2024,
+          "officialWebsite": "https://www.mothercare.co.id"
+        },
+        "tags": ["Pakaian", "Lembut", "Perlindungan", "Fashion"]
+      },
+      {
+        "id": 24,
+        "name": "Matras Perlak Anti Air",
+        "description": "Matras perlak anti air untuk kenyamanan bayi saat tidur.",
+        "price": 115000,
+        "image": "./public/img/perlak.jpg",
+        "details": {
+          "brand": "Skip Hop",
+          "releaseYear": 2023,
+          "officialWebsite": "https://www.skiphop.com"
+        },
+        "tags": ["Matras", "Anti Air", "Tidur", "Perlak"]
+      }
+      
+  ]
+  
