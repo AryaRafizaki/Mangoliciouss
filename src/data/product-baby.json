@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Popok Bayi Sekali Pakai - Size M",
+    "category": "Perawatan Bayi",
+    "price": 75000,
+    "image": "https://via.placeholder.com/100x100?text=Popok+M",
+    "brand": "MamyPoko"
+  },
+  {
+    "title": "Bubur Bayi Organik Rasa Pisang",
+    "category": "Makanan Bayi",
+    "price": 25000,
+    "image": "https://via.placeholder.com/100x100?text=Bubur+Pisang",
+    "brand": "Gerber"
+  },
+  {
+    "title": "Minyak Telon Plus",
+    "category": "Perawatan Bayi",
+    "price": 18000,
+    "image": "https://via.placeholder.com/100x100?text=Minyak+Telon",
+    "brand": "My Baby"
+  },
+  {
+    "title": "Baju Tidur Bayi Lengan Panjang",
+    "category": "Pakaian",
+    "price": 40000,
+    "image": "https://via.placeholder.com/100x100?text=Baju+Tidur",
+    "brand": "Velvet Junior"
+  },
+  {
+    "title": "Mainan Gantung Stroller",
+    "category": "Mainan",
+    "price": 35000,
+    "image": "https://via.placeholder.com/100x100?text=Mainan+Stroller",
+    "brand": "Fisher-Price"
+  },
+  {
+    "title": "Bedak Bayi Hypoallergenic",
+    "category": "Perawatan Bayi",
+    "price": 15000,
+    "image": "https://via.placeholder.com/100x100?text=Bedak+Bayi",
+    "brand": "Zwitsal"
+  },
+  {
+    "title": "Botol Susu Anti Kolik 150ml",
+    "category": "Perlengkapan Mandi",
+    "price": 60000,
+    "image": "https://via.placeholder.com/100x100?text=Botol+Susu",
+    "brand": "Philips Avent"
+  },
+  {
+    "title": "Paket Perlengkapan Mandi Bayi",
+    "category": "Perlengkapan Mandi",
+    "price": 95000,
+    "image": "https://via.placeholder.com/100x100?text=Mandi+Bayi",
+    "brand": "Johnson's Baby"
+  },
+  {
+    "title": "Teether Bayi Bebas BPA",
+    "category": "Mainan",
+    "price": 22000,
+    "image": "https://via.placeholder.com/100x100?text=Teether",
+    "brand": "Mombella"
+  },
+  {
+    "title": "Topi Rajut Bayi",
+    "category": "Pakaian",
+    "price": 18000,
+    "image": "https://via.placeholder.com/100x100?text=Topi+Bayi",
+    "brand": "Tiny Baby"
+  },
+  {
+    "title": "Snack Bayi Puffs Rasa Apel",
+    "category": "Makanan Bayi",
+    "price": 30000,
+    "image": "https://via.placeholder.com/100x100?text=Snack+Bayi",
+    "brand": "Happy Baby"
+  },
+  {
+    "title": "Gunting Kuku Bayi Set",
+    "category": "Perawatan Bayi",
+    "price": 25000,
+    "image": "https://via.placeholder.com/100x100?text=Gunting+Kuku",
+    "brand": "Safety 1st"
+  },
+  {
+    "title": "Celana Pop Baby 5 pcs",
+    "category": "Pakaian",
+    "price": 55000,
+    "image": "https://via.placeholder.com/100x100?text=Celana+Pop",
+    "brand": "Little Palmerhaus"
+  },
+  {
+    "title": "Mainan Mandi Bayi Bentuk Hewan",
+    "category": "Mainan",
+    "price": 27000,
+    "image": "https://via.placeholder.com/100x100?text=Mainan+Mandi",
+    "brand": "Playgro"
+  },
+  {
+    "title": "Sabun Bayi Cair 200ml",
+    "category": "Perlengkapan Mandi",
+    "price": 20000,
+    "image": "https://via.placeholder.com/100x100?text=Sabun+Bayi",
+    "brand": "Pigeon"
+  }
+]

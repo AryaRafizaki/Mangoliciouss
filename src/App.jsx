@@ -3,6 +3,7 @@ import React from 'react';
 import { Suspense } from 'react';
 import { Route, Routes } from 'react-router-dom';
 import Loading from './components/Loading';
+import ProdukDetail from './pages/ProdukDetail';
 // import Dashboard from "./pages/Dashboard";
 // import Shop from "./pages/Shop";
 // import About from './pages/About';
@@ -49,6 +50,7 @@ function App() {
               <Route path="/Shop" element={<Shop />} />
               <Route path="/About" element={<About />} />
               <Route path="/Contact" element={<Contact />} />
+              <Route path="/produk/:id" element={<ProdukDetail/>} />
             </Route>
             <Route element={<AuthLayout />}>
               <Route path="/login" element={<Login />} />

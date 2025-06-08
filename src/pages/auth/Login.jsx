@@ -1,6 +1,6 @@
 import { BsFillExclamationDiamondFill } from "react-icons/bs"
 import { ImSpinner2 } from "react-icons/im"
-import axios from "axios"
+import axios from 'axios'; 
 import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 

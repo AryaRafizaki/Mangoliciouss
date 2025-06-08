@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "Baju Bayi",
+    "slug": "baju-bayi",
+    "price": "Rp. 250.000",
+    "image": "/img/baju.jpg",
+    "stock": true,
+    "description": "Baju bayi berbahan katun lembut dan nyaman untuk kulit bayi."
+  },
+  {
+    "id": "2",
+    "name": "Sepatu Bayi",
+    "slug": "sepatu-bayi",
+    "price": "Rp. 150.000",
+    "image": "/img/sepatu.jpeg",
+    "stock": true,
+    "description": "Sepatu bayi dengan sol anti slip dan bahan lembut."
+  },
+  {
+    "id": "3",
+    "name": "Popok Bayi",
+    "slug": "popok-bayi",
+    "price": "Rp. 100.000",
+    "image": "/img/popok.jpeg",
+    "stock": true,
+    "description": "Popok bayi sekali pakai dengan daya serap tinggi."
+  },
+  {
+    "id": "4",
+    "name": "Perlak Bayi",
+    "slug": "perlak-bayi",
+    "price": "Rp. 399.000",
+    "image": "/img/perlak.jpg",
+    "stock": true,
+    "description": "Perlak anti air dengan permukaan lembut dan empuk."
+  }
+]
