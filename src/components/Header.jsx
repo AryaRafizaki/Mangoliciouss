@@ -1,60 +1,64 @@
-import { FaBell, FaSearch } from "react-icons/fa";
-import { FcAreaChart } from "react-icons/fc";
-import { SlSettings } from "react-icons/sl";
-import { Link, NavLink } from "react-router-dom";
+import React from "react";
+import { NavLink } from "react-router-dom";
 
-
-
-export default function Header() {
-  const menuClass = ({ isActive }) =>
-    `flex cursor-pointer items-center rounded-xl p-4  space-x-2
-        ${isActive ?
-      "text-hijau bg-green-200 font-extrabold" :
-      "text-gray-600 hover:text-hijau hover:bg-green-200 hover:font-extrabold"
-    }`
+export default function HeaderGuest() {
   return (
+    <header className="w-full flex items-center justify-between px-8 py-6 text-pink-600 bg-pink-100 shadow-md fixed top-0 left-0 z-10">
 
-    <header className="w-full border-b">
-     
+      {/* Kiri - Menu Navigasi */}
+      <nav className="space-x-6 hidden md:flex text-sm font-medium">
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
+          }
+        >
+          Home
+        </NavLink>
+        <NavLink
+          to="/Shop"
+          className={({ isActive }) =>
+            isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
+          }
+        >
+          Produk
+        </NavLink>
+        <NavLink
+          to="/About"
+          className={({ isActive }) =>
+            isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
+          }
+        >
+          About
+        </NavLink>
+        <NavLink
+          to="/About"
+          className={({ isActive }) =>
+            isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
+          }
+        >
+          Ulasan
+        </NavLink>
+      </nav>
 
-      {/* Middle Bar */}
-      <div className="bg-blue-100 flex items-center justify-between px-6 py-3">
-        {/* Search */}
-        <div className="flex-1 max-w-sm">
-          <input
-            type="text"
-            placeholder="Search"
-            className="w-full border rounded-full px-4 py-2 text-sm"
-          />
-        </div>
-
-        {/* Logo */}
-        <div className="flex-1 text-center">
-          <h1 className="text-xl font-bold text-purple-700">🧸 Kidify</h1>
-        </div>
-
-        {/* Icons */}
-        <div className="flex-1 flex justify-end gap-6 text-gray-700 text-lg">
-          <button>🔍</button>
-          <button>👤 </button>
-          <button>🤍</button>
-          <button className="relative">
-            🛒
-            <span className="absolute -top-2 -right-2 text-xs bg-purple-500 text-white rounded-full w-5 h-5 flex items-center justify-center">2</span>
-          </button>
-        </div>
+      {/* Tengah - Nama Brand */}
+      <div className="absolute left-1/2 transform -translate-x-1/2">
+        <h1 className="text-2xl md:text-3xl font-bold text-pink-500 tracking-wide">
+          Lababy World<span className="text-yellow-500"> & Gift</span>
+        </h1>
       </div>
 
-      {/* Bottom Nav */}
-      <nav className="bg-blue-100 text-sm font-semibold text-gray-700 border-t">
-        <ul className="flex justify-center space-x-6 py-2">
-          <NavLink to="/" className={menuClass}>home</NavLink>
-          <NavLink to="/Shop" className={menuClass}>shop</NavLink>
-          <NavLink to="/About" className={menuClass}>about</NavLink>
-          <NavLink to="/Contact" className={menuClass}>contact</NavLink>
-
-        </ul>
-      </nav>
+      {/* Kanan - Tombol */}
+      <div className="space-x-3 hidden md:flex">
+        <NavLink to="/login">
+          <button className="bg-pink-400 hover:bg-pink-500 text-white text-sm font-semibold px-4 py-2 rounded-full">Login</button>
+        </NavLink>
+        <NavLink to="/register">
+          <button className="bg-pink-400 hover:bg-pink-500 text-white text-sm font-semibold px-4 py-2 rounded-full">
+            Register
+          </button>
+        </NavLink>
+      </div>
     </header>
   );
 }

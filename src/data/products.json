@@ -34,5 +34,14 @@
     "image": "/img/perlak.jpg",
     "stock": true,
     "description": "Perlak anti air dengan permukaan lembut dan empuk."
+  },
+  {
+    "id": "5",
+    "name": "Stroler",
+    "slug": "stroler-bayi",
+    "price": "Rp. 399.000",
+    "image": "/img/stroller.jpg",
+    "stock": true,
+    "description": "Perlak anti air dengan permukaan lembut dan empuk."
   }
 ]
