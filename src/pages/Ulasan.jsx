@@ -58,27 +58,27 @@ export default function Ulasan() {
     }
   };
 
-  const handleDelete = async (id) => {
-    if (!window.confirm("Yakin ingin menghapus ulasan ini?")) return;
-    try {
-      setLoading(true);
-      setError("");
-      await ulasanAPI.deleteUlasan(id);
-      setSuccess("Ulasan berhasil dihapus!");
-      setTimeout(() => setSuccess(""), 3000);
-      loadUlasan();
-    } catch (err) {
-      console.error("Delete error:", err);
-      setError("Gagal menghapus ulasan.");
-    } finally {
-      setLoading(false);
-    }
-  };
+  // const handleDelete = async (id) => {
+  //   if (!window.confirm("Yakin ingin menghapus ulasan ini?")) return;
+  //   try {
+  //     setLoading(true);
+  //     setError("");
+  //     await ulasanAPI.deleteUlasan(id);
+  //     setSuccess("Ulasan berhasil dihapus!");
+  //     setTimeout(() => setSuccess(""), 3000);
+  //     loadUlasan();
+  //   } catch (err) {
+  //     console.error("Delete error:", err);
+  //     setError("Gagal menghapus ulasan.");
+  //   } finally {
+  //     setLoading(false);
+  //   }
+  // };
 
   return (
     <div className="bg-[#FFF5E5] min-h-screen py-12 pt-20">
       <div className="max-w-3xl mx-auto p-6 bg-[#FFF5E5] rounded-2xl">
-        <h2 className="text-3xl font-bold text-pink-400 mb-6">Data Ulasan</h2>
+        <h2 className="text-3xl font-bold text-pink-400 mb-6">Berikan Ulasan Anda</h2>
 
         {error && <AlertBox type="error">{error}</AlertBox>}
         {success && <AlertBox type="success">{success}</AlertBox>}
@@ -135,7 +135,7 @@ export default function Ulasan() {
                     <th className="px-6 py-3 text-left text-sm font-semibold">#</th>
                     <th className="px-6 py-3 text-left text-sm font-semibold">Nama</th>
                     <th className="px-6 py-3 text-left text-sm font-semibold">Komentar</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold">Aksi</th>
+                    {/* <th className="px-6 py-3 text-left text-sm font-semibold">Aksi</th> */}
                   </tr>
                 </thead>
                 <tbody className="bg-white divide-y divide-gray-200">
@@ -144,14 +144,14 @@ export default function Ulasan() {
                       <td className="px-6 py-4">{index + 1}</td>
                       <td className="px-6 py-4">{item.name}</td>
                       <td className="px-6 py-4 max-w-xs truncate">{item.comments}</td>
-                      <td className="px-6 py-4">
-                        <button
+                      <td className=" py-4">
+                        {/* <button
                           onClick={() => handleDelete(item.id)}
                           title="Hapus"
                           disabled={loading}
                         >
                           <AiFillDelete className="text-red-500 text-xl hover:text-red-700" />
-                        </button>
+                        </button> */}
                       </td>
                     </tr>
                   ))}

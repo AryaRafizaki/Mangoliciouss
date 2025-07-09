@@ -5,6 +5,7 @@ import { Route, Routes } from 'react-router-dom';
 import Loading from './components/Loading';
 import ProdukDetail from './pages/ProdukDetail';
 import Transaksi from './pages/Transaksi';
+import Testimonial from './pages/Testimonial';
 // import Dashboard from "./pages/Dashboard";
 // import Shop from "./pages/Shop";
 // import About from './pages/About';
@@ -57,6 +58,7 @@ function App() {
               <Route path="/Ulasan" element={<Ulasan />} />
               <Route path="/Keranjang" element={<Keranjang />} />
               <Route path="/Transaksi" element={<Transaksi />} />
+              <Route path="/Testimonial" element={<Testimonial/>} />
             </Route>
             <Route element={<AuthLayout />}>
               <Route path="/login" element={<Login />} />

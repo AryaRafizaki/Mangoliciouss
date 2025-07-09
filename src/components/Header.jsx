@@ -37,13 +37,21 @@ export default function HeaderGuest() {
         >
           About
         </NavLink>
-        <NavLink
+        {/* <NavLink
           to="/Ulasan"
           className={({ isActive }) =>
             isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
           }
         >
           Ulasan
+        </NavLink> */}
+        <NavLink
+          to="/Testimonial"
+          className={({ isActive }) =>
+            isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
+          }
+        >
+          Testimonial
         </NavLink>
       </nav>
 

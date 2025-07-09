@@ -21,9 +21,9 @@ export default function Footer() {
             <div>
               <h3 className="font-semibold text-pink-500 mb-3">Navigasi</h3>
               <ul className="flex flex-col items-center gap-2 text-sm">
-                <li><Link to="/home" className="hover:text-pink-400 transition">Home</Link></li>
-                <li><Link to="/produk" className="hover:text-pink-400 transition">Produk</Link></li>
-                <li><Link to="/about" className="hover:text-pink-400 transition">About</Link></li>
+                <li><Link to="/" className="hover:text-pink-400 transition">Home</Link></li>
+                <li><Link to="/Shop" className="hover:text-pink-400 transition">Produk</Link></li>
+                <li><Link to="/About" className="hover:text-pink-400 transition">About</Link></li>
                 {/* <li><Link to="/contact" className="hover:text-pink-400 transition">Contact</Link></li> */}
               </ul>
             </div>
@@ -44,7 +44,7 @@ export default function Footer() {
                   WhatsApp: 0813-6304-4964
                 </a>
               </p>
-              <p className="text-sm">Email: hello@perfectplaytime.com</p>
+              {/* <p className="text-sm">Email: hello@perfectplaytime.com</p> */}
             </div>
 
             {/* Sosial Media */}
