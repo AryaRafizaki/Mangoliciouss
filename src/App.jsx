@@ -4,6 +4,7 @@ import { Suspense } from 'react';
 import { Route, Routes } from 'react-router-dom';
 import Loading from './components/Loading';
 import ProdukDetail from './pages/ProdukDetail';
+import Transaksi from './pages/Transaksi';
 // import Dashboard from "./pages/Dashboard";
 // import Shop from "./pages/Shop";
 // import About from './pages/About';
@@ -34,6 +35,8 @@ const GuestLayout = React.lazy(() => import("./layouts/GuestLayout"));
 const HalamanUtama = React.lazy(() => import("./pages/guest/HalmanUtama"));
 const Product = React.lazy(() => import("./pages/guest/Product"));
 const AboutGuest = React.lazy(() => import("./pages/guest/AboutGuest"));
+const Ulasan = React.lazy(() => import("./pages/Ulasan"));
+const Keranjang = React.lazy(() => import("./pages/Keranjang"));
 function App() {
 
 
@@ -51,6 +54,9 @@ function App() {
               <Route path="/About" element={<About />} />
               <Route path="/Contact" element={<Contact />} />
               <Route path="/produk/:id" element={<ProdukDetail/>} />
+              <Route path="/Ulasan" element={<Ulasan />} />
+              <Route path="/Keranjang" element={<Keranjang />} />
+              <Route path="/Transaksi" element={<Transaksi />} />
             </Route>
             <Route element={<AuthLayout />}>
               <Route path="/login" element={<Login />} />

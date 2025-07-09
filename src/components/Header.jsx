@@ -1,12 +1,18 @@
 import React from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 
 export default function HeaderGuest() {
   return (
     <header className="w-full flex items-center justify-between px-8 py-6 text-pink-600 bg-pink-100 shadow-md fixed top-0 left-0 z-10">
+      {/* Kiri - Nama Brand */}
+      <div className="flex-shrink-0">
+        <h1 className="text-2xl md:text-3xl font-bold text-pink-500 tracking-wide">
+          Lababy World<span className="text-yellow-500"> & Gift</span>
+        </h1>
+      </div>
 
-      {/* Kiri - Menu Navigasi */}
-      <nav className="space-x-6 hidden md:flex text-sm font-medium">
+      {/* Tengah - Menu Navigasi */}
+      <nav className="absolute left-1/2 transform -translate-x-1/2 flex space-x-6 text-sm font-medium">
         <NavLink
           to="/"
           className={({ isActive }) =>
@@ -32,7 +38,7 @@ export default function HeaderGuest() {
           About
         </NavLink>
         <NavLink
-          to="/About"
+          to="/Ulasan"
           className={({ isActive }) =>
             isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
           }
@@ -41,23 +47,23 @@ export default function HeaderGuest() {
         </NavLink>
       </nav>
 
-      {/* Tengah - Nama Brand */}
-      <div className="absolute left-1/2 transform -translate-x-1/2">
-        <h1 className="text-2xl md:text-3xl font-bold text-pink-500 tracking-wide">
-          Lababy World<span className="text-yellow-500"> & Gift</span>
-        </h1>
-      </div>
-
-      {/* Kanan - Tombol */}
-      <div className="space-x-3 hidden md:flex">
-        <NavLink to="/login">
-          <button className="bg-pink-400 hover:bg-pink-500 text-white text-sm font-semibold px-4 py-2 rounded-full">Login</button>
-        </NavLink>
-        <NavLink to="/register">
-          <button className="bg-pink-400 hover:bg-pink-500 text-white text-sm font-semibold px-4 py-2 rounded-full">
-            Register
-          </button>
-        </NavLink>
+      {/* Kanan - Icon Keranjang */}
+      <div className="flex items-center space-x-3">
+        <Link to="/Keranjang" className="relative">
+          <svg
+            className="w-6 h-6 text-pink-500 hover:text-pink-600 transition"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.3 5.2a1 1 0 00.98 1.3h12.44a1 1 0 00.98-1.3L17 13M7 13l10 0M9 21h.01M15 21h.01"
+            />
+          </svg>
+        </Link>
       </div>
     </header>
   );

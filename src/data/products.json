@@ -6,6 +6,7 @@
     "price": "Rp. 250.000",
     "image": "/img/baju.jpg",
     "stock": true,
+    "category": "Pakaian",
     "description": "Baju bayi berbahan katun lembut dan nyaman untuk kulit bayi."
   },
   {
@@ -15,6 +16,7 @@
     "price": "Rp. 150.000",
     "image": "/img/sepatu.jpeg",
     "stock": true,
+    "category": "Pakaian",
     "description": "Sepatu bayi dengan sol anti slip dan bahan lembut."
   },
   {
@@ -24,6 +26,7 @@
     "price": "Rp. 100.000",
     "image": "/img/popok.jpeg",
     "stock": true,
+    "category": "Perawatan",
     "description": "Popok bayi sekali pakai dengan daya serap tinggi."
   },
   {
@@ -33,15 +36,77 @@
     "price": "Rp. 399.000",
     "image": "/img/perlak.jpg",
     "stock": true,
+    "category": "Perlengkapan Tidur",
     "description": "Perlak anti air dengan permukaan lembut dan empuk."
   },
   {
     "id": "5",
     "name": "Stroler",
     "slug": "stroler-bayi",
-    "price": "Rp. 399.000",
+    "price": "Rp. 1.200.000",
     "image": "/img/stroller.jpg",
     "stock": true,
-    "description": "Perlak anti air dengan permukaan lembut dan empuk."
+    "category": "Perlengkapan Jalan-Jalan",
+    "description": "Stroler bayi ringan dan mudah dilipat untuk mobilitas tinggi."
+  },
+  {
+    "id": "6",
+    "name": "Botol Susu",
+    "slug": "botol-susu",
+    "price": "Rp. 85.000",
+    "image": "/img/botol.jpg",
+    "stock": true,
+    "category": "Perlengkapan Makan & Minum",
+    "description": "Botol susu BPA-Free dengan dot silikon anti kolik."
+  },
+  {
+    "id": "7",
+    "name": "Selimut Bayi",
+    "slug": "selimut-bayi",
+    "price": "Rp. 180.000",
+    "image": "/img/Selimut.jpeg",
+    "stock": true,
+    "category": "Perlengkapan Tidur",
+    "description": "Selimut bayi berbahan fleece lembut untuk kehangatan ekstra."
+  },
+  {
+    "id": "8",
+    "name": "Mainan Gantung",
+    "slug": "mainan-gantung",
+    "price": "Rp. 120.000",
+    "image": "/img/gantung.jpg",
+    "stock": true,
+    "category": "Mainan",
+    "description": "Mainan gantung edukatif dengan warna cerah dan suara."
+  },
+  {
+    "id": "9",
+    "name": "Tempat Makan Bayi",
+    "slug": "tempat-makan-bayi",
+    "price": "Rp. 275.000",
+    "image": "/img/Tempat makan.jpg",
+    "stock": true,
+    "category": "Perlengkapan Makan & Minum",
+    "description": "High chair bayi yang nyaman dan aman untuk waktu makan."
+  },
+  {
+    "id": "10",
+    "name": "Gendongan Bayi",
+    "slug": "gendongan-bayi",
+    "price": "Rp. 320.000",
+    "image": "/img/gendongan.jpg",
+    "stock": true,
+    "category": "Perlengkapan Jalan-Jalan",
+    "description": "Gendongan ergonomis untuk bayi dengan dukungan punggung."
+  },
+  {
+    "id": "11",
+    "name": "Sikat Botol Bayi",
+    "slug": "sikat-botol-bayi",
+    "price": "Rp. 45.000",
+    "image": "/img/sikat-botol.jpg",
+    "stock": true,
+    "category": "Perlengkapan Makan & Minum",
+    "description": "Sikat botol dengan ujung fleksibel untuk membersihkan secara menyeluruh."
   }
 ]

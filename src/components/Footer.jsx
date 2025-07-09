@@ -24,7 +24,7 @@ export default function Footer() {
                 <li><Link to="/home" className="hover:text-pink-400 transition">Home</Link></li>
                 <li><Link to="/produk" className="hover:text-pink-400 transition">Produk</Link></li>
                 <li><Link to="/about" className="hover:text-pink-400 transition">About</Link></li>
-                <li><Link to="/contact" className="hover:text-pink-400 transition">Contact</Link></li>
+                {/* <li><Link to="/contact" className="hover:text-pink-400 transition">Contact</Link></li> */}
               </ul>
             </div>
 
@@ -59,12 +59,12 @@ export default function Footer() {
                 >
                   <FaInstagram />
                 </a>
-                <a
+                {/* <a
                   href="#"
                   className="hover:text-pink-400 transition"
                 >
                   <FaFacebookF />
-                </a>
+                </a> */}
                 <a
                   href="https://www.tiktok.com/@lababyworld"
                   target="_blank"

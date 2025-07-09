@@ -2,7 +2,7 @@ export default function About() {
   return (
     <div className="bg-[#FFF1ED] text-gray-800">
       {/* HERO Section */}
-      <div className="relative pt-21">
+      <div className="relative pt-17">
         <img
           src="/img/Bg_Bayi.jpg"
           alt="Hero Background"
@@ -10,14 +10,14 @@ export default function About() {
         />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
           <h1 className="text-white text-4xl md:text-6xl font-extrabold drop-shadow-lg leading-snug">
-            YOUR DREAM <br /> BABY SHOP
+            Tempat Terbaik untuk <br /> Si Kecil Tersayang
           </h1>
-          <button className="mt-6 bg-white text-pink-500 font-semibold px-6 py-3 rounded-full shadow hover:bg-rose-100 transition">
+          {/* <button className="mt-6 bg-white text-pink-500 font-semibold px-6 py-3 rounded-full shadow hover:bg-rose-100 transition">
             EXPLORE NOW
-          </button>
+          </button> */}
         </div>
         <img src="/img/cloud.png" className="absolute top-10 left-10 w-16" alt="cloud" />
-        <img src="/img/moon.png" className="absolute top-20 right-14 w-20" alt="moon" />
+        {/* <img src="/img/moon.png" className="absolute top-20 right-14 w-20" alt="moon" /> */}
       </div>
 
       {/* ABOUT Section */}
@@ -33,9 +33,9 @@ export default function About() {
                Temukan berbagai kebutuhan bayi dengan kualitas terbaik. Kami hadir untuk menemani setiap momen berharga tumbuh 
            kembang buah hati Anda dari yang pertama hingga yang selamanya berkesan.
             </p>
-            <button className="bg-rose-400 text-white px-6 py-3 rounded-full shadow hover:bg-rose-500 transition">
+            {/* <button className="bg-rose-400 text-white px-6 py-3 rounded-full shadow hover:bg-rose-500 transition">
               EXPLORE
-            </button>
+            </button> */}
           </div>
 
           {/* Gambar Bayi */}
@@ -56,7 +56,7 @@ export default function About() {
         </div>
 
         {/* Icon Kategori */}
-        <div className="mt-16 flex flex-wrap justify-center items-center gap-6">
+        {/* <div className="mt-16 flex flex-wrap justify-center items-center gap-6">
           {["Beds", "Tents", "Specials", "Carriage", "Bottles", "New", "Clothings", "Baths"].map((label, index) => (
             <div key={index} className="flex flex-col items-center">
               <div className="w-16 h-16 bg-white rounded-full shadow flex items-center justify-center mb-2">
@@ -65,7 +65,7 @@ export default function About() {
               <span className="text-sm text-gray-700">{label}</span>
             </div>
           ))}
-        </div>
+        </div> */}
       </div>
 
       {/* FITUR Section */}
@@ -118,8 +118,8 @@ export default function About() {
           {/* Info Kontak */}
           <div className="md:w-1/2 text-center md:text-left">
             <h2 className="text-4xl font-bold text-rose-400 mb-6">
-              EVERYTHING A <br />
-              <span className="text-rose-500">BABY NEEDS</span>
+              SEMUA KEBUTUHAN <br />
+              <span className="text-rose-500">SI KECIL</span>
             </h2>
 
             <ul className="text-gray-700 mb-6 space-y-2">
