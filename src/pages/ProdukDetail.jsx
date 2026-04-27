@@ -40,14 +40,14 @@ export default function ProdukDetail() {
 
         {/* Informasi Produk */}
         <div className="flex flex-col justify-center">
-          <h1 className="text-3xl md:text-4xl font-bold text-pink-500 mb-4">
+          <h1 className="text-3xl md:text-4xl font-bold text-orange-500 mb-4">
             {product.name}
           </h1>
           <p className="text-gray-600 mb-6 leading-relaxed">{product.description}</p>
-          <p className="text-2xl font-semibold text-rose-500 mb-6">{product.price}</p>
+          <p className="text-2xl font-semibold text-gray-500 mb-6">{product.price}</p>
 
           <button
-            className="bg-rose-400 hover:bg-rose-500 transition text-white font-semibold py-3 px-6 rounded-full shadow-md w-full md:w-auto"
+            className="bg-green-400 hover:bg-green-500 transition text-white font-semibold py-3 px-6 rounded-full shadow-md w-full md:w-auto"
             onClick={tambahKeKeranjang}
           >
             🛒 Beli Sekarang

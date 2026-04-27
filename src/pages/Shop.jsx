@@ -8,6 +8,7 @@ export default function Shop() {
   const [selectedCategory, setSelectedCategory] = useState("Semua");
   const [filtered, setFiltered] = useState(products);
   const [quote, setQuote] = useState("");
+  const [produkDitambahkan, setProdukDitambahkan] = useState(null); // 🆕
 
   const categories = ["Semua", ...new Set(products.map((item) => item.category))];
 
@@ -41,7 +42,7 @@ export default function Shop() {
       .then((data) => setQuote(data.content));
   }, []);
 
-  // ✅ Tambah ke localStorage keranjang
+  // ✅ Tambah ke localStorage + tampilkan modal
   const handleTambahKeranjang = (produk) => {
     const keranjangLokal = JSON.parse(localStorage.getItem("keranjang")) || [];
     const sudahAda = keranjangLokal.find((item) => item.id === produk.id);
@@ -59,13 +60,16 @@ export default function Shop() {
     }
 
     localStorage.setItem("keranjang", JSON.stringify(updatedCart));
-    alert("✅ Produk ditambahkan ke keranjang!");
+
+    // Tampilkan modal
+    setProdukDitambahkan(produk.name);
+    document.getElementById("keranjang_modal").showModal();
   };
 
   return (
     <div className="min-h-screen bg-[#fff4ed] px-6 py-10 pt-25">
       <div className="text-center mb-8">
-        <h1 className="text-4xl font-extrabold text-pink-500 tracking-wide mb-2">
+        <h1 className="text-4xl font-extrabold text-gray-700 tracking-wide mb-2">
           PRODUK KAMI
         </h1>
         <p className="text-sm italic text-gray-500">{quote && `"${quote}"`}</p>
@@ -94,7 +98,7 @@ export default function Shop() {
           </div>
         </div>
 
-        <div className="relative w-full max-w-sm">
+        <div className="dropdown dropdown-start">
           <select
             className="appearance-none w-full pl-10 pr-8 py-2 rounded-full border border-pink-200 shadow-sm bg-white text-sm text-gray-700 focus:outline-none focus:ring-2 focus:ring-pink-300"
             value={selectedCategory}
@@ -143,21 +147,21 @@ export default function Shop() {
               alt={p.name}
               className="w-32 h-32 object-contain mx-auto mb-4"
             />
-            <p className="text-xs text-pink-400 tracking-wide mb-1">SPECIALS</p>
-            <h3 className="text-md font-semibold text-pink-500 mb-1">{p.name}</h3>
+            {/* <p className="text-xs text-orange-400 tracking-wide mb-1">SPECIALS</p> */}
+            <h3 className="text-md font-semibold text-gray-800 mb-1">{p.name}</h3>
             <p className="text-sm text-gray-600 mb-4">{p.price}</p>
             <div className="flex justify-center items-center gap-2">
               <Link to={`/produk/${p.id}`}>
-                <button className="px-4 py-2 text-sm rounded-full bg-pink-400 text-white hover:bg-pink-500 transition">
+                <button className="px-4 py-2 text-sm rounded-full bg-orange-700 text-white hover:bg-orange-500 transition">
                   Lihat Detail
                 </button>
               </Link>
               <button
                 onClick={() => handleTambahKeranjang(p)}
-                className="p-2 rounded-full bg-pink-100 hover:bg-pink-200 transition"
+                className="p-2 rounded-full bg-black-100 hover:bg-orange-400 transition"
               >
                 <svg
-                  className="w-5 h-5 text-pink-500"
+                  className="w-5 h-5 text-yellow-500"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="2"
@@ -174,6 +178,21 @@ export default function Shop() {
           </div>
         ))}
       </div>
+
+      {/* 🆕 Modal */}
+      <dialog id="keranjang_modal" className="modal">
+        <div className="modal-box">
+          <h3 className="font-bold text-lg">Berhasil!</h3>
+          <p className="py-4">
+            Produk <strong>{produkDitambahkan}</strong> telah ditambahkan ke keranjang.
+          </p>
+          <div className="modal-action">
+            <form method="dialog">
+              <button className="btn">Tutup</button>
+            </form>
+          </div>
+        </div>
+      </dialog>
     </div>
   );
 }

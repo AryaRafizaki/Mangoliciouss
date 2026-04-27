@@ -3,11 +3,11 @@ import { NavLink, Link } from "react-router-dom";
 
 export default function HeaderGuest() {
   return (
-    <header className="w-full flex items-center justify-between px-8 py-6 text-pink-600 bg-pink-100 shadow-md fixed top-0 left-0 z-10">
+    <header className="w-full flex items-center justify-between px-8 py-6 text-white-600 bg-orange-500 shadow-md fixed top-0 left-0 z-10">
       {/* Kiri - Nama Brand */}
       <div className="flex-shrink-0">
-        <h1 className="text-2xl md:text-3xl font-bold text-pink-500 tracking-wide">
-          Lababy World<span className="text-yellow-500"> & Gift</span>
+        <h1 className="text-2xl md:text-3xl font-bold text-white-500 tracking-wide">
+          Mango<span className="text-yellow-500">liciouss</span>
         </h1>
       </div>
 
@@ -16,7 +16,7 @@ export default function HeaderGuest() {
         <NavLink
           to="/"
           className={({ isActive }) =>
-            isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
+            isActive ? "text-grey-900 font-bold" : "hover:text-grey-400"
           }
         >
           Home
@@ -24,7 +24,7 @@ export default function HeaderGuest() {
         <NavLink
           to="/Shop"
           className={({ isActive }) =>
-            isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
+            isActive ? "text-grey-900 font-bold" : "hover:text-grey-400"
           }
         >
           Produk
@@ -32,7 +32,7 @@ export default function HeaderGuest() {
         <NavLink
           to="/About"
           className={({ isActive }) =>
-            isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
+            isActive ? "text-grey-900 font-bold" : "hover:text-grey-400"
           }
         >
           About
@@ -45,21 +45,21 @@ export default function HeaderGuest() {
         >
           Ulasan
         </NavLink> */}
-        <NavLink
+        {/* <NavLink
           to="/Testimonial"
           className={({ isActive }) =>
-            isActive ? "text-pink-600 font-bold" : "hover:text-pink-400"
+            isActive ? "text-grey-900 font-bold" : "hover:text-grey-400"
           }
         >
           Testimonial
-        </NavLink>
+        </NavLink> */}
       </nav>
 
       {/* Kanan - Icon Keranjang */}
       <div className="flex items-center space-x-3">
         <Link to="/Keranjang" className="relative">
           <svg
-            className="w-6 h-6 text-pink-500 hover:text-pink-600 transition"
+            className="w-6 h-6 text-grey-500 hover:text-grey-600 transition"
             fill="none"
             stroke="currentColor"
             strokeWidth="2"

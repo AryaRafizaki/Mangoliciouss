@@ -1,112 +1,63 @@
 [
   {
     "id": "1",
-    "name": "Baju Bayi",
+    "name": "Mango Creamy",
     "slug": "baju-bayi",
-    "price": "Rp. 250.000",
-    "image": "/img/baju.jpg",
+    "price": "Rp. 15.000",
+    "image": "/img/MangoCreamy.jpeg",
     "stock": true,
-    "category": "Pakaian",
-    "description": "Baju bayi berbahan katun lembut dan nyaman untuk kulit bayi."
+    "category": "Mango",
+    "description": "Pure mango with freshmilk and vanilla ice cream."
   },
   {
     "id": "2",
-    "name": "Sepatu Bayi",
+    "name": "Mango Squash",
     "slug": "sepatu-bayi",
-    "price": "Rp. 150.000",
-    "image": "/img/sepatu.jpeg",
+    "price": "Rp. 15.000",
+    "image": "/img/mangoSquash.jpeg",
     "stock": true,
-    "category": "Pakaian",
-    "description": "Sepatu bayi dengan sol anti slip dan bahan lembut."
+    "category": "Mango",
+    "description": "Pure mango with soda and vanilla ice cream."
   },
   {
     "id": "3",
-    "name": "Popok Bayi",
+    "name": "Strawberry Creamy",
     "slug": "popok-bayi",
-    "price": "Rp. 100.000",
-    "image": "/img/popok.jpeg",
+    "price": "Rp. 15.000",
+    "image": "/img/strawberyCreamy.jpeg",
     "stock": true,
-    "category": "Perawatan",
-    "description": "Popok bayi sekali pakai dengan daya serap tinggi."
+    "category": "Strawberry",
+    "description": "Pure strawberry with fresh milk and vanilla ice cream."
   },
   {
     "id": "4",
-    "name": "Perlak Bayi",
+    "name": "Mango Yakult",
     "slug": "perlak-bayi",
-    "price": "Rp. 399.000",
-    "image": "/img/perlak.jpg",
+    "price": "Rp. 12.000",
+    "image": "/img/mangoYakult.jpeg",
     "stock": true,
-    "category": "Perlengkapan Tidur",
-    "description": "Perlak anti air dengan permukaan lembut dan empuk."
+    "category": "Mango",
+    "description": "Pure mango with yakult (Contains Mango Jelly and Natade Coco)."
   },
   {
     "id": "5",
-    "name": "Stroler",
+    "name": "Coco Mango Creamy",
     "slug": "stroler-bayi",
-    "price": "Rp. 1.200.000",
-    "image": "/img/stroller.jpg",
+    "price": "Rp. 15.000",
+    "image": "/img/cocoMangoCreamy.jpeg",
     "stock": true,
-    "category": "Perlengkapan Jalan-Jalan",
-    "description": "Stroler bayi ringan dan mudah dilipat untuk mobilitas tinggi."
+    "category": "Mango",
+    "description": "Pure mango with coconut milk and vanilla ice cream."
   },
   {
     "id": "6",
-    "name": "Botol Susu",
+    "name": "Mango Sticky Rice",
     "slug": "botol-susu",
-    "price": "Rp. 85.000",
-    "image": "/img/botol.jpg",
+    "price": "Rp. 25.000",
+    "image": "/img/MangoStickyRice.jpeg",
     "stock": true,
-    "category": "Perlengkapan Makan & Minum",
-    "description": "Botol susu BPA-Free dengan dot silikon anti kolik."
-  },
-  {
-    "id": "7",
-    "name": "Selimut Bayi",
-    "slug": "selimut-bayi",
-    "price": "Rp. 180.000",
-    "image": "/img/Selimut.jpeg",
-    "stock": true,
-    "category": "Perlengkapan Tidur",
-    "description": "Selimut bayi berbahan fleece lembut untuk kehangatan ekstra."
-  },
-  {
-    "id": "8",
-    "name": "Mainan Gantung",
-    "slug": "mainan-gantung",
-    "price": "Rp. 120.000",
-    "image": "/img/gantung.jpg",
-    "stock": true,
-    "category": "Mainan",
-    "description": "Mainan gantung edukatif dengan warna cerah dan suara."
-  },
-  {
-    "id": "9",
-    "name": "Tempat Makan Bayi",
-    "slug": "tempat-makan-bayi",
-    "price": "Rp. 275.000",
-    "image": "/img/Tempat makan.jpg",
-    "stock": true,
-    "category": "Perlengkapan Makan & Minum",
-    "description": "High chair bayi yang nyaman dan aman untuk waktu makan."
-  },
-  {
-    "id": "10",
-    "name": "Gendongan Bayi",
-    "slug": "gendongan-bayi",
-    "price": "Rp. 320.000",
-    "image": "/img/gendongan.jpg",
-    "stock": true,
-    "category": "Perlengkapan Jalan-Jalan",
-    "description": "Gendongan ergonomis untuk bayi dengan dukungan punggung."
-  },
-  {
-    "id": "11",
-    "name": "Sikat Botol Bayi",
-    "slug": "sikat-botol-bayi",
-    "price": "Rp. 45.000",
-    "image": "/img/sikat-botol.jpg",
-    "stock": true,
-    "category": "Perlengkapan Makan & Minum",
-    "description": "Sikat botol dengan ujung fleksibel untuk membersihkan secara menyeluruh."
+    "category": "Sticky Rice",
+    "description": "Maango and sticky rice with milk and grated cheese."
   }
+  
 ]
